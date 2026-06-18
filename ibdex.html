@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026 - Sustentabilidade</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap&quot; rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:#f5f7f2;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#2e7d32,#66bb6a);
+color:white;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#dcedc8;
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600&#39;) center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:20px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#4caf50;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#2e7d32;
+}
+
+section{
+padding:80px 10%;
+}
+
+.titulo{
+text-align:center;
+font-size:40px;
+color:#2e7d32;
+margin-bottom:40px;
+}
+
+.sobre{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.sobre img{
+width:100%;
+border-radius:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#2e7d32;
+margin-bottom:15px;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.numeros{
+background:#2e7d32;
+color:white;
+}
+
+.estatisticas{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.estatisticas h2{
+font-size:50px;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.sobre{
+grid-template-columns:1fr;
+}
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">🌱 Agrinho 2026</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#sustentabilidade">Sustentabilidade</a>
+<a href="#galeria">Galeria</a>
+<a href="#dados">Dados</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Sustentabilidade no Campo e na Cidade</h1>
+
+<p>
+Projeto Agrinho 2026 - Construindo um futuro mais verde,
+consciente e sustentável para as próximas gerações.
+</p>
+
+<a href="#sobre" class="btn">Saiba Mais</a>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2 class="titulo">O Projeto Agrinho 2026</h2>
+
+<div class="sobre">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&quot; alt="Agricultura Sustentável">
+
+<div>
+
+<p>
+O Agrinho é um dos maiores programas educacionais do Brasil,
+promovendo cidadania, educação ambiental e sustentabilidade.
+Em 2026, o tema destaca a importância da preservação dos recursos
+naturais, da inovação no campo e da responsabilidade social.
+</p>
+
+<br>
+
+<p>
+A sustentabilidade envolve ações que equilibram o desenvolvimento
+econômico, a proteção ambiental e o bem-estar da sociedade,
+garantindo qualidade de vida para as futuras gerações.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="sustentabilidade">
+
+<h2 class="titulo">Práticas Sustentáveis</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌳 Preservação Ambiental</h3>
+<p>
+Proteção das florestas, rios e biodiversidade para manter o equilíbrio ecológico.
+</p>
+</div>
+
+<div class="card">
+<h3>💧 Uso Consciente da Água</h3>
+<p>
+Redução do desperdício e aproveitamento inteligente dos recursos hídricos.
+</p>
+</div>
+
+<div class="card">
+<h3>♻️ Reciclagem</h3>
+<p>
+Separação correta dos resíduos e reaproveitamento de materiais.
+</p>
+</div>
+
+<div class="card">
+<h3>☀️ Energia Limpa</h3>
+<p>
+Utilização de fontes renováveis como energia solar e eólica.
+</p>
+</div>
+
+<div class="card">
+<h3>🚜 Agricultura Sustentável</h3>
+<p>
+Produção agrícola com menor impacto ambiental e maior eficiência.
+</p>
+</div>
+
+<div class="card">
+<h3>🌎 Consciência Social</h3>
+<p>
+Participação da comunidade em ações de preservação e cidadania.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2 class="titulo">Galeria Sustentável</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=900"&gt;
+
+<img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=900"&gt;
+
+<img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=900"&gt;
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900"&gt;
+
+<img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900"&gt;
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"&gt;
+
+</div>
+
+</section>
+
+<section class="numeros" id="dados">
+
+<h2 class="titulo" style="color:white;">
+Sustentabilidade em Números
+</h2>
+
+<div class="estatisticas">
+
+<div>
+<h2>100%</h2>
+<p>Compromisso com o Meio Ambiente</p>
+</div>
+
+<div>
+<h2>50+</h2>
+<p>Ações Educativas</p>
+</div>
+
+<div>
+<h2>1000+</h2>
+<p>Alunos Impactados</p>
+</div>
+
+<div>
+<h2>2026</h2>
+<p>Ano do Projeto Agrinho</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>🌱 Projeto Agrinho 2026</h3>
+
+<p>
+Sustentabilidade: cuidar hoje para garantir o amanhã.
+</p>
+
+<br>
+
+<p>
+Desenvolvido para apresentação escolar • VS Code • HTML + CSS
+</p>
+
+</footer>
+
+</body>
+</html>
